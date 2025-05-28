@@ -1,0 +1,2 @@
+On Day 2 we didn't do much related to the project as we were doing other tasks.
+We just edited the code to add a manual button (on our website) so that the user could control the amount of water they use for the plant.
