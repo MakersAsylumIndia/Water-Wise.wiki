@@ -1,7 +1,7 @@
 ## 🔗 Block/Circuit Diagram
 
-> _Add your circuit diagram or system architecture here._  
-> _Upload your image in the repo (PNG/JPG) and embed it:_
+![IMG-20250529-WA0006](https://github.com/user-attachments/assets/20b79c7e-c73d-4dfc-9644-86688a271f4a)
+schematic for our project.
 
 ---
 
