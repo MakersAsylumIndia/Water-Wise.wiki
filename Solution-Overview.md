@@ -1,16 +1,12 @@
 ## 💡 Solution Overview
-
-> _Summarise how your project solves the problem using technology/design._
-
+Our project helps to water plants remotely and keep them healthy. It could even be used on a bigger scale for fields once we build on it. 
 ---
 
 ## 🛠️ Skills Applied
 
-> _List the key skills you applied in this project:_
 - Electronics
 - Coding (Arduino/Python/etc.)
 - CAD Design
-- Fabrication
 - 3D Printing
 - Research
 
