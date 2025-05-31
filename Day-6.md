@@ -1,0 +1,1 @@
+We updated GitHub completely and created the presentation for our pitch. The code and wiring stopped working for some reason so we had to rewire and resolder it. We tried to work a bit on the user interface code. 
